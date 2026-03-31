@@ -1,4 +1,9 @@
-#include <bits/stdc++.h>
+#include <string>
+#include <cstring>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+#include <algorithm>
 using namespace std;
 
 class mystring {
